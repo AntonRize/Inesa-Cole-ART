@@ -334,5 +334,19 @@
     "image": "images/1796936461597-20261210_165336.jpg",
     "alt": "Meadow Trail",
     "featured": false
+  },
+  {
+    "id": "painting-1796938270416",
+    "title": "Golden Hour Memory",
+    "medium": "acrylic on board",
+    "dimensions": "",
+    "price": 0,
+    "year": "",
+    "description": "",
+    "available": true,
+    "shopifyProductId": "",
+    "image": "images/1796938266412-20261210_112119.jpg",
+    "alt": "Golden Hour Memory",
+    "featured": false
   }
 ]
