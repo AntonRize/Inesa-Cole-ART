@@ -348,5 +348,19 @@
     "image": "images/1797030173084-1000053655.jpg",
     "alt": "Golden Hour Memory",
     "featured": false
+  },
+  {
+    "id": "painting-1797032929076",
+    "title": "Svyat Vechir",
+    "medium": "Acrylic on canvas",
+    "dimensions": "50x40",
+    "price": 350,
+    "year": "2026",
+    "description": "Inspired by the sacred traditions of Ukraine , Xmas Eve (Svyat Vechir). A quiet moonlit night in a village of snow - covered tached huts, where kolyadnyky ( carolers ) carrying  the ChristmasStar through the drift brining light sons and blessings of peace and hope into  every home.",
+    "available": true,
+    "shopifyProductId": "",
+    "image": "images/1797032923385-1000053659.jpg",
+    "alt": "Svyat Vechir",
+    "featured": false
   }
 ]
